@@ -41,6 +41,7 @@
   const submit=form.querySelector('button[type=submit]');
   submit.disabled=false;
   const show=(heading,text)=>{
+    review.querySelector('.welcome')?.remove();
     review.querySelector('h2').textContent=heading;
     review.querySelector('p').textContent=text;
     review.hidden=false;review.focus();
@@ -68,6 +69,18 @@
       if(res.status===201 && /^[0-9a-f-]{36}$/.test(data.result)){
         form.reset();form.hidden=true;
         show('Received for review','Your business is not published. Keep this reference for the editor. '+data.result);
+        const welcome=document.createElement('div');
+        welcome.className='welcome';
+        const note=document.createElement('p');
+        note.textContent='Welcome to '+form.dataset.brand+'. I’m Jason, the publisher and a fellow small business owner. If you’d like a local introduction, tell me who you’d like to meet and what you could offer them. I’ll ask both sides before sharing contact details.';
+        const invite=document.createElement('a');
+        invite.href='mailto:'+form.dataset.editor+'?subject='+encodeURIComponent('Optional introduction request · '+data.result)+'&body='+encodeURIComponent('I would like to meet …\nI can offer …\nMy neighborhood is …');
+        invite.textContent='Ask Jason for an introduction by email';
+        const fine=document.createElement('p');
+        fine.className='fine';
+        fine.textContent='Optional. This has no bearing on listing approval and does not subscribe you to a newsletter.';
+        welcome.append(note,invite,fine);
+        review.append(welcome);
       }else if(res.status===422)show('Category excluded','Cleaning businesses are not eligible for this directory.');
       else if(res.status===400)show('Check your details','Check each field and use your business homepage without tracking links.');
       else throw Error();
