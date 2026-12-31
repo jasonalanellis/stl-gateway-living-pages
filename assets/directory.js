@@ -39,6 +39,17 @@
     e.target.setCustomValidity('');
   });
   const submit=form.querySelector('button[type=submit]');
+  const exchange=()=>{
+    const enabled=form.elements.network.checked;
+    document.querySelector('#exchange').hidden=!enabled;
+    for(const name of ['need','offer']){
+      const field=form.elements[name];
+      field.required=enabled;field.disabled=!enabled;
+      if(!enabled)field.setCustomValidity('');
+    }
+  };
+  form.elements.network.addEventListener('change',exchange);
+  exchange();
   submit.disabled=false;
   const show=(heading,text)=>{
     review.querySelector('.welcome')?.remove();
@@ -51,6 +62,8 @@
     if(submit.disabled)return;
     const fields=Object.fromEntries(new FormData(form));
     fields.permission=form.elements.permission.checked;
+    fields.welcome=form.elements.welcome.checked;
+    fields.network=form.elements.network.checked;
     fields.city=form.dataset.city;
     const fail=(field,reason)=>{
       form.elements[field].setCustomValidity(reason);
@@ -68,21 +81,10 @@
       const data=await res.json();
       if(res.status===201 && /^[0-9a-f-]{36}$/.test(data.result)){
         form.reset();form.hidden=true;
-        show('Received for review','Your business is not published. Keep this reference for the editor. '+data.result);
-        const welcome=document.createElement('div');
-        welcome.className='welcome';
-        const note=document.createElement('p');
-        note.textContent='Welcome to '+form.dataset.brand+'. I’m Jason, the publisher and a fellow small business owner. If you’d like a local introduction, tell me who you’d like to meet and what you could offer them. I’ll ask both sides before sharing contact details.';
-        const invite=document.createElement('a');
-        invite.href='mailto:'+form.dataset.editor+'?subject='+encodeURIComponent('Optional introduction request · '+data.result)+'&body='+encodeURIComponent('I would like to meet …\nI can offer …\nMy neighborhood is …');
-        invite.textContent='Ask Jason for an introduction by email';
-        const fine=document.createElement('p');
-        fine.className='fine';
-        fine.textContent='Optional. This has no bearing on listing approval and does not subscribe you to a newsletter.';
-        welcome.append(note,invite,fine);
-        review.append(welcome);
+        show('Received for review','Your business is not published. The editor will review it.');
+        review.querySelector('p').append(' We’ll email your receipt. '+(fields.network?'Jason will review possible introductions privately.':'')+' Reference '+data.result);
       }else if(res.status===422)show('Category excluded','Cleaning businesses are not eligible for this directory.');
-      else if(res.status===400)show('Check your details','Check each field and use your business homepage without tracking links.');
+      else if(res.status===400)show('Check your details','Check your email and homepage. Leave links and contact details out of your private answers.');
       else throw Error();
     } catch {
       show('Submission unconfirmed','Please contact the editor below before retrying.');
