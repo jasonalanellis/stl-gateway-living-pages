@@ -516,6 +516,24 @@
   "c": "article"
  },
  {
+  "t": "Local picks",
+  "u": "/best/",
+  "d": "Browse plans by neighborhood",
+  "c": "guide"
+ },
+ {
+  "t": "Local vendor directory",
+  "u": "/vendors/",
+  "d": "Find a local business",
+  "c": "guide"
+ },
+ {
+  "t": "List your business",
+  "u": "/add-listing/",
+  "d": "Submit a vendor for editorial review",
+  "c": "guide"
+ },
+ {
   "t": "Forest Park · Free",
   "u": "/districts.html#area1",
   "d": "Saint Louis Art Museum · Art Hill",
@@ -4464,16 +4482,16 @@
   "daily": true
  },
  {
-  "t": "Fashion House Soirée 2027",
+  "t": "I WANT CANDY: NYE at Handlebar",
   "u": "/calendar.html",
-  "d": "Maryland House by Brennan's · Thu, Dec 31",
+  "d": "HandleBar · Thu, Dec 31",
   "c": "events",
   "daily": true
  },
  {
-  "t": "I WANT CANDY: NYE at Handlebar",
+  "t": "Fashion House Soirée 2027",
   "u": "/calendar.html",
-  "d": "HandleBar · Thu, Dec 31",
+  "d": "Maryland House by Brennan's · Thu, Dec 31",
   "c": "events",
   "daily": true
  },
@@ -4488,6 +4506,13 @@
   "t": "New Year's Eve Karaoke Party",
   "u": "/calendar.html",
   "d": "The Heavy Anchor · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Trash & Flash New Year's Bash",
+  "u": "/calendar.html",
+  "d": "Rehab Bar and Grill · Thu, Dec 31",
   "c": "events",
   "daily": true
  },
@@ -4730,6 +4755,13 @@
   "daily": true
  },
  {
+  "t": "Family Sunday",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · Saint Louis Art Museum · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "St. Louis Blues vs. Calgary Flames",
   "u": "/calendar.html",
   "d": "Enterprise Center · Sun, Jan 3",
@@ -4821,6 +4853,13 @@
   "daily": true
  },
  {
+  "t": "Let’s Talk in the Galleries—Art After 1945",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · Saint Louis Art Museum · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Kawaii Rave",
   "u": "/calendar.html",
   "d": "Delmar Hall · Fri, Jan 8",
@@ -4835,9 +4874,23 @@
   "daily": true
  },
  {
+  "t": "Drop-in Collection Tour—City in Layers",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · Saint Louis Art Museum · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Lindenwood University vs. University of Delaware, Women's NCAA Hockey",
   "u": "/calendar.html",
   "d": "Saint Louis Music Park · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Audio Description Tour—City in Layers",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · Saint Louis Art Museum · Fri, Jan 8",
   "c": "events",
   "daily": true
  },
@@ -4873,6 +4926,13 @@
   "t": "The Last Stop: A Dave Matthews Tribute Band",
   "u": "/calendar.html",
   "d": "The Old Rock House · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Morisot, Manet, and the Matter of Independence",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · The Farrell Auditorium · Sat, Jan 9",
   "c": "events",
   "daily": true
  },
@@ -5066,6 +5126,90 @@
   "daily": true
  },
  {
+  "t": "St. Louis Ambush vs. Stars",
+  "u": "/calendar.html",
+  "d": "Family Arena · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "St. Louis Ambush vs. Tacoma Stars",
+  "u": "/calendar.html",
+  "d": "Family Arena · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "St. Louis Blues vs. Minnesota Wild",
+  "u": "/calendar.html",
+  "d": "Enterprise Center · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "1% Productions Presents: Emo Nite",
+  "u": "/calendar.html",
+  "d": "Off Broadway · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Gimme Gimme Disco: THE ULTIMATE ABBA & DISCO PARTY",
+  "u": "/calendar.html",
+  "d": "The Duck Room at Blueberry Hill · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Rachmaninoff’s Symphonic Dances",
+  "u": "/calendar.html",
+  "d": "Powell Symphony Hall · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "17th Annual St. Louis Teen Talent Competition Finals",
+  "u": "/calendar.html",
+  "d": "The Fabulous Fox Theatre · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Hip Hop Orchestra",
+  "u": "/calendar.html",
+  "d": "The Factory · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "80s Skate Night with The RetroNerds & Skate Culture",
+  "u": "/calendar.html",
+  "d": "The Sovereign · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Taylor Steele & The Love Preachers",
+  "u": "/calendar.html",
+  "d": "The Old Rock House · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Worry Wart w/ Rejected Limbs, Placated, Payoff",
+  "u": "/calendar.html",
+  "d": "The Sinkhole · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Dave Black and Ian Lubar",
+  "u": "/calendar.html",
+  "d": "The Focal Point · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Dream. Discover. Connect.",
   "u": "/calendar.html",
   "d": "Saint Louis Science Center · Sat, Jan 16",
@@ -5089,7 +5233,7 @@
  {
   "t": "St. Louis event calendar",
   "u": "/calendar.html",
-  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 30, 2026 at 9:03 PM CT.",
+  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 31, 2026 at 6:10 AM CT.",
   "c": "guide",
   "daily": true
  },
@@ -5106,23 +5250,5 @@
   "d": "New in town or looking for a change of routine? Start with the local guides or see what writers around town are covering.",
   "c": "guide",
   "daily": true
- },
- {
-  "t": "Local picks",
-  "u": "/best/",
-  "d": "Browse plans by neighborhood",
-  "c": "guide"
- },
- {
-  "t": "Local vendor directory",
-  "u": "/vendors/",
-  "d": "Find a local business",
-  "c": "guide"
- },
- {
-  "t": "List your business",
-  "u": "/add-listing/",
-  "d": "Submit a vendor for editorial review",
-  "c": "guide"
  }
 ]
