@@ -4401,41 +4401,6 @@
   "daily": true
  },
  {
-  "t": "Rinn Netherton Duo",
-  "u": "/calendar.html",
-  "d": "Evangeline's Bistro and Music House · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
-  "u": "/calendar.html",
-  "d": "Enterprise Center · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Charleston White",
-  "u": "/calendar.html",
-  "d": "Helium Comedy Club · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "The Great Gatsby",
-  "u": "/calendar.html",
-  "d": "The Fabulous Fox Theatre · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Voodoo Grateful Dead Night 1",
-  "u": "/calendar.html",
-  "d": "Atomic by Jamo · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
   "t": "Noon Year’s Eve",
   "u": "/calendar.html",
   "d": "Missouri History Museum · Thu, Dec 31",
@@ -4709,6 +4674,13 @@
   "daily": true
  },
  {
+  "t": "The Great Gatsby",
+  "u": "/calendar.html",
+  "d": "The Fabulous Fox Theatre · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Lindenwood University vs. Minnesota State University, Mankato, Women's NCAA Hockey",
   "u": "/calendar.html",
   "d": "Saint Louis Music Park · Sat, Jan 2",
@@ -4733,6 +4705,13 @@
   "t": "Steve Ewing Duo",
   "u": "/calendar.html",
   "d": "Corner Pub & Grill · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Seashine, Shitstorm, Perfect Worker, Ate Up",
+  "u": "/calendar.html",
+  "d": "The Heavy Anchor · Sat, Jan 2",
   "c": "events",
   "daily": true
  },
@@ -4765,6 +4744,20 @@
   "daily": true
  },
  {
+  "t": "Yoga Class",
+  "u": "/calendar.html",
+  "d": "The Heavy Anchor · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Geek Trivia",
+  "u": "/calendar.html",
+  "d": "The Heavy Anchor · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "The Science Center is Closed Today!",
   "u": "/calendar.html",
   "d": "Saint Louis Science Center · Tue, Jan 5",
@@ -4779,7 +4772,7 @@
   "daily": true
  },
  {
-  "t": "The X",
+  "t": "The X-Files Trivia",
   "u": "/calendar.html",
   "d": "The Heavy Anchor · Wed, Jan 6",
   "c": "events",
@@ -4814,7 +4807,7 @@
   "daily": true
  },
  {
-  "t": "Progress Report",
+  "t": "Progress Report: A Stand-Up Comedy Show",
   "u": "/calendar.html",
   "d": "The Heavy Anchor · Thu, Jan 7",
   "c": "events",
@@ -4845,13 +4838,6 @@
   "t": "Lindenwood University vs. University of Delaware, Women's NCAA Hockey",
   "u": "/calendar.html",
   "d": "Saint Louis Music Park · Fri, Jan 8",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "St. Louis Blues vs. Ottawa Senators",
-  "u": "/calendar.html",
-  "d": "Enterprise Center · Fri, Jan 8",
   "c": "events",
   "daily": true
  },
@@ -4905,6 +4891,13 @@
   "daily": true
  },
  {
+  "t": "The Last Show: Bruiser Queen, Scarlet Tanager, Superfun Yeah Yeah Rocketship, Bobby Stevens",
+  "u": "/calendar.html",
+  "d": "The Heavy Anchor · Sat, Jan 9",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Been There/Done That: An Aux Cord challenge feat Original Songs, and the songs that sampled them",
   "u": "/calendar.html",
   "d": "CBGB · Sat, Jan 9",
@@ -4922,13 +4915,6 @@
   "t": "THE TRL PARTY: The Ultimate 2000s Throwback Party",
   "u": "/calendar.html",
   "d": "Delmar Hall · Sat, Jan 9",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Joel",
-  "u": "/calendar.html",
-  "d": "The Heavy Anchor · Sat, Jan 9",
   "c": "events",
   "daily": true
  },
@@ -5103,7 +5089,7 @@
  {
   "t": "St. Louis event calendar",
   "u": "/calendar.html",
-  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 30, 2026 at 5:52 PM CT.",
+  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 30, 2026 at 9:03 PM CT.",
   "c": "guide",
   "daily": true
  },
