@@ -5106,5 +5106,23 @@
   "d": "New in town or looking for a change of routine? Start with the local guides or see what writers around town are covering.",
   "c": "guide",
   "daily": true
+ },
+ {
+  "t": "Local picks",
+  "u": "/best/",
+  "d": "Browse plans by neighborhood",
+  "c": "guide"
+ },
+ {
+  "t": "Local vendor directory",
+  "u": "/vendors/",
+  "d": "Find a local business",
+  "c": "guide"
+ },
+ {
+  "t": "List your business",
+  "u": "/add-listing/",
+  "d": "Submit a vendor for editorial review",
+  "c": "guide"
  }
 ]

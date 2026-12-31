@@ -1,0 +1,33 @@
+.vendor-path{padding:12px 5%;background:#f1eadd;color:#21332f;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;font:bold 15px/1.5 Arial,sans-serif}
+.vendor-path a{color:var(--c,#793b24);text-decoration:underline;text-underline-offset:4px}
+.vendor-path a:hover{color:#132e2a}
+.business{width:min(1110px,90%);margin:auto;padding:56px 0}
+.business h1,.business h2,.business h3{font-family:Georgia,serif;letter-spacing:-.035em;line-height:1.09;color:#192825;margin:0 0 18px}
+.business h1{font-size:clamp(40px,6vw,76px);max-width:18ch}
+.business h2{font-size:clamp(26px,3vw,38px)}
+.business h3{font-size:26px}
+.business p{max-width:62ch;font:17px/1.55 Arial,sans-serif;margin:10px 0 18px;color:#3e4c45}
+.business small{color:var(--c);display:block;font:bold 12px/1.45 Arial;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.business a:not(.btn){color:var(--c);text-decoration:underline;text-underline-offset:4px}
+.business .btn{display:inline-block}
+.biz-top{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:32px;margin-bottom:46px}
+.biz-aside{background:#f3eddf;border-top:4px solid var(--c);padding:28px}
+.biz-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0 42px}
+.biz-tile{background:white;border:1px solid #dbd6c9;border-radius:6px;padding:25px}
+.biz-tile:hover{border-color:var(--c)}
+.biz-tile p{font-size:16px}
+.business label{display:block;font-weight:700;margin:20px 0 8px}
+.business input,.business textarea,.business select{box-sizing:border-box;display:block;border:1px solid #8d9489;border-radius:4px;padding:12px;width:100%;color:#192825;background:#fff;font:16px Arial;max-width:100%}
+.business :focus-visible{outline:3px double var(--c);outline-offset:4px}
+.business .fine{font-size:14px;line-height:1.5}
+.business form{max-width:720px;margin:20px auto 50px}
+.business button{cursor:pointer;margin-top:20px;font:700 16px Arial}
+.business .tags{display:flex;flex-wrap:wrap;gap:12px;margin:15px 0}
+.business .tags a{background:#f2ebdc;padding:10px 14px;border-radius:5px}
+.business [hidden]{display:none}
+.business .biz-check{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.business input[type=checkbox]{width:20px;height:20px;flex-shrink:0}
+.business #review{overflow-wrap:anywhere;max-width:740px;margin:22px auto}
+#review pre{font:16px/1.6 Arial;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:840px){.biz-top,.biz-grid{grid-template-columns:1fr}.business{padding:32px 0}.business .biz-aside{padding:20px}.vendor-path{font-size:14px}.vendor-path span{display:none}}
+.business form{display:block;border-radius:4px;box-shadow:none}.business :is(input,textarea,select){min-width:0;flex:none}.business :is(a,h3,p){overflow-wrap:anywhere}.business .biz-tile{scroll-margin-top:30px}.business .biz-tile:target{border-color:var(--c);background:#f6eddf}
