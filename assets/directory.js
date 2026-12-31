@@ -64,6 +64,9 @@
     fields.permission=form.elements.permission.checked;
     fields.welcome=form.elements.welcome.checked;
     fields.network=form.elements.network.checked;
+    const tags = new URLSearchParams(location.search);
+    const campaign = [tags.get('utm_source'),tags.get('utm_campaign'),tags.get('utm_content')||'direct'].join('.').replace(/_(?=\d{4}-)/,'-');
+    if (/^(publisher|merchant_group|owner_referral|social|website|instagram|facebook|qr)\.(first100_sdlg|first100_stlgl|north-park|la-jolla|delmar-loop|central-west-end)\.(guide|partner|maya|nico|kate|marcus|direct)(-\d{4}-\d{2}-\d{2})?$/.test(campaign)) fields.campaign=campaign;
     fields.city=form.dataset.city;
     const fail=(field,reason)=>{
       form.elements[field].setCustomValidity(reason);

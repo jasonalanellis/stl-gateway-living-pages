@@ -8,7 +8,7 @@
   const tags = new URLSearchParams();
   for (const key of ['utm_source','utm_medium','utm_campaign','utm_content']) {
     const value = params.get(key);
-    if (/^(sdlg|stlgl|facebook|instagram|partner|website|email|social|referral|qr|family|weekend|neighborhood|market|dogs|guide|direct|\d{4}-\d{2}-\d{2})$/.test(value || '')) tags.set(key,value);
+    if (/^(first100_sdlg|first100_stlgl|north-park|la-jolla|delmar-loop|central-west-end|publisher|merchant_group|owner_referral|maya|nico|kate|marcus|partner|guide|sdlg|stlgl|facebook|instagram|partner|website|email|social|referral|qr|family|weekend|neighborhood|market|dogs|guide|direct|(?:maya|nico|kate|marcus|guide|partner)[_-]\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2})$/.test(value || '')) tags.set(key,value);
   }
   let enabled = false;
   let referrer = '';
@@ -81,8 +81,14 @@
     if (value==='yes' && window['ga-disable-'+id]) location.reload();
   };
   document.body.append(box);
+  const guide = document.querySelector('.place');
+  if (guide) {
+    if (!tags.has('utm_source')) tags.set('utm_source','website');
+    if (!tags.has('utm_campaign')) tags.set('utm_campaign',guide.dataset.slug);
+    if (!tags.has('utm_content')) tags.set('utm_content','direct');
+  }
   for (const a of document.links) {
-    if (a.origin===location.origin && a.pathname==='/subscribe/' || a.hostname==='subscribe-forms.beehiiv.com') {
+    if (a.origin===location.origin && ['/subscribe/','/add-listing/'].includes(a.pathname) || a.hostname==='subscribe-forms.beehiiv.com') {
       for (const [k,v] of tags) {const u=new URL(a.href);u.searchParams.set(k,v);a.href=u.href}
     }
   }
