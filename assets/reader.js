@@ -33,7 +33,18 @@
     const tag = document.createElement('script');
     tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+id;
     document.head.append(tag);
-    if (tags.get('utm_medium')==='email') track('issue_visit',{issue:tags.get('utm_campaign')});
+    const issue = tags.get('utm_campaign');
+    if (tags.get('utm_medium')==='email' && tags.get('utm_source')===city && /^\d{4}-\d{2}-\d{2}$/.test(issue || '')) {
+      const marker = 'guide_issue_' + issue;
+      let seen = false;
+      try {
+        seen = sessionStorage.getItem(marker)==='1';
+        sessionStorage.setItem(marker,'1');
+      } catch {
+        seen = referrer===location.origin || performance.getEntriesByType('navigation')[0]?.type==='reload';
+      }
+      if (!seen) track('issue_visit',{issue});
+    }
     if (page==='/subscribe/') track('signup_page');
   }
   let choice = null;
@@ -55,6 +66,11 @@
     try {localStorage.setItem(key,value)} catch {}
     if (value==='yes') start();
     else {
+      try {
+        for (const key of Object.keys(sessionStorage)) {
+          if (key.startsWith('guide_issue_')) sessionStorage.removeItem(key);
+        }
+      } catch {}
       enabled=false;window['ga-disable-'+id]=true;
       for(const item of document.cookie.split(';')) {
         const name=item.split('=')[0].trim();
