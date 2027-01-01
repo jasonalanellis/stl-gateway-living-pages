@@ -4260,7 +4260,7 @@
  {
   "t": "A mosaic visit around services",
   "u": "/field.html#tip29",
-  "d": "Cathedral Basilica of Saint Louis · Check the cathedral’s worship schedule before planning a sightseeing visit. Focus first on one arch or panel rather than trying to photograph every surface.",
+  "d": "Cathedral Basilica of Saint Louis · Check the cathedral’s worship schedule before planning a sightseeing visit. Focus first on one arch or panel rather than trying to photograph the whole ceiling.",
   "c": "guide",
   "daily": true
  },
@@ -4419,265 +4419,6 @@
   "daily": true
  },
  {
-  "t": "Noon Year’s Eve",
-  "u": "/calendar.html",
-  "d": "Missouri History Museum · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "New Year's Eve Party",
-  "u": "/calendar.html",
-  "d": "The Lemp Mansion Restaurant and Inn · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "COZY NIGHT New Years Eve",
-  "u": "/calendar.html",
-  "d": "The Improv Shop · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Fred Hammond’s New Year’s Eve Celebration",
-  "u": "/calendar.html",
-  "d": "City Winery St. Louis · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "NYE: Hardcore, Breakbeat, Accordion, Saucer",
-  "u": "/calendar.html",
-  "d": "Moshmellow · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "New Year’s Eve Party",
-  "u": "/calendar.html",
-  "d": "City Museum · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "TIMEBANDITS: A Fantastical Retro-Futuristic New Year’s Eve Affair",
-  "u": "/calendar.html",
-  "d": "Das Bevo · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "NYE LIVE! St. Louis",
-  "u": "/calendar.html",
-  "d": "St. Louis Ballpark Village · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Clockwork NYE: Big Gigantic, Nikita",
-  "u": "/calendar.html",
-  "d": "Mississippi Underground · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "I WANT CANDY: NYE at Handlebar",
-  "u": "/calendar.html",
-  "d": "HandleBar · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Fashion House Soirée 2027",
-  "u": "/calendar.html",
-  "d": "Maryland House by Brennan's · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "NYE at The Roof: Black & White Gala",
-  "u": "/calendar.html",
-  "d": "Tin Roof: A Live Music Joint · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "New Year's Eve Karaoke Party",
-  "u": "/calendar.html",
-  "d": "The Heavy Anchor · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Trash & Flash New Year's Bash",
-  "u": "/calendar.html",
-  "d": "Rehab Bar and Grill · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Voodoo Grateful Dead Night 2",
-  "u": "/calendar.html",
-  "d": "Atomic by Jamo · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Pulxe Presents: Midnight Madness NYE 2027",
-  "u": "/calendar.html",
-  "d": "Hot Java Bar · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "New Year's Eve! Guy Cook & The Hardchargers",
-  "u": "/calendar.html",
-  "d": "1860 Saloon · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Spectacular New Years Eve",
-  "u": "/calendar.html",
-  "d": "Casa Loma Ballroom · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Vita Sole: New Year's Eve | 2027",
-  "u": "/calendar.html",
-  "d": "Angad Arts Hotel St. Louis, Tapestry Collection by Hilton · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Reggaetn Factory New Years Eve",
-  "u": "/calendar.html",
-  "d": "Red Flag · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "2027 New Year's Eve",
-  "u": "/calendar.html",
-  "d": "Molly's in Soulard · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Mike Zito",
-  "u": "/calendar.html",
-  "d": "The Old Rock House · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "The Mighty Pines 90’s NYE",
-  "u": "/calendar.html",
-  "d": "The Golden Record · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Noizu",
-  "u": "/calendar.html",
-  "d": "The Nightclub at Ameristar · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Ninajirachi",
-  "u": "/calendar.html",
-  "d": "The Factory · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Preschool Science Series – Healthy Food Fun (FREE)",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Discovery Room",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "OMNIMAX: Secrets of the Sea",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "PLANETARIUM: The Little Star That Could 360",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "OMNIMAX: Lost Wolves of Yellowstone",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "ENERGY STAGE: STEM Performance",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "PLANETARIUM: The (NEW) Sky Tonight",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "OMNIMAX: Deep Sky",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "PLANETARIUM: Planets of the Sun",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "PLANETARIUM: The Earth Today: A Changing Planet",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "OMNIMAX: Dune: Part Three",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Thu, Dec 31",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Free Fridays—Women Impressionists and the Land",
-  "u": "/calendar.html",
-  "d": "Saint Louis Art Museum · Saint Louis Art Museum · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
   "t": "Eddie Griffin",
   "u": "/calendar.html",
   "d": "Helium Comedy Club · Fri, Jan 1",
@@ -4692,7 +4433,70 @@
   "daily": true
  },
  {
+  "t": "Discovery Room",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "OMNIMAX: Secrets of the Sea",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "PLANETARIUM: The Little Star That Could 360",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "OMNIMAX: Lost Wolves of Yellowstone",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "ENERGY STAGE: STEM Performance",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "PLANETARIUM: The (NEW) Sky Tonight",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "OMNIMAX: Apollo 11 – First Steps Edition",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "PLANETARIUM: Planets of the Sun",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "PLANETARIUM: The Earth Today: A Changing Planet",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "OMNIMAX: Dune: Part Three",
   "u": "/calendar.html",
   "d": "Saint Louis Science Center · Fri, Jan 1",
   "c": "events",
@@ -4853,13 +4657,6 @@
   "daily": true
  },
  {
-  "t": "Let’s Talk in the Galleries—Art After 1945",
-  "u": "/calendar.html",
-  "d": "Saint Louis Art Museum · Saint Louis Art Museum · Fri, Jan 8",
-  "c": "events",
-  "daily": true
- },
- {
   "t": "Kawaii Rave",
   "u": "/calendar.html",
   "d": "Delmar Hall · Fri, Jan 8",
@@ -4870,13 +4667,6 @@
   "t": "Voodoo Talking Heads",
   "u": "/calendar.html",
   "d": "The Pageant · Fri, Jan 8",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Drop-in Collection Tour—City in Layers",
-  "u": "/calendar.html",
-  "d": "Saint Louis Art Museum · Saint Louis Art Museum · Fri, Jan 8",
   "c": "events",
   "daily": true
  },
@@ -5126,6 +4916,13 @@
   "daily": true
  },
  {
+  "t": "Toddler and Me",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · Education Center · Sat, Jan 16",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "St. Louis Ambush vs. Stars",
   "u": "/calendar.html",
   "d": "Family Arena · Sat, Jan 16",
@@ -5217,9 +5014,65 @@
   "daily": true
  },
  {
+  "t": "Elmo’s Got the Moves",
+  "u": "/calendar.html",
+  "d": "The Factory · Sun, Jan 17",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "2027 Rev. Dr. Martin Luther King Jr. Celebration—We Who Believe In Freedom",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · Sun, Jan 17",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Iconic Conversations: Kyle Olson, Mapping Greater Cahokia",
+  "u": "/calendar.html",
+  "d": "Gateway Arch · Sun, Jan 17",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "2027 Rev. Dr. Martin Luther King Jr. Celebration—We Who Believe in Freedom",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · The Farrell Auditorium · Sun, Jan 17",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "PLANETARIUM: Solar Sunday Telescope Viewing (FREE)",
   "u": "/calendar.html",
   "d": "Saint Louis Science Center · Sun, Jan 17",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Member Plus Foundations—The American Collection",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · The Farrell Auditorium · Tue, Jan 19",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Teas & Tours—Threads of History",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · Panorama · Thu, Jan 21",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "SLAM Cinema—Go West!",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · The Farrell Auditorium · Fri, Jan 22",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "USAF Chamber Winds Performance—Picturing Independence",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · The Farrell Auditorium · Sun, Jan 24",
   "c": "events",
   "daily": true
  },
@@ -5231,9 +5084,23 @@
   "daily": true
  },
  {
+  "t": "Baby and Me",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · Saint Louis Art Museum · Fri, Jan 29",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "SLAM Underground—METROPOLIS",
+  "u": "/calendar.html",
+  "d": "Saint Louis Art Museum · Saint Louis Art Museum · Fri, Jan 29",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "St. Louis event calendar",
   "u": "/calendar.html",
-  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 31, 2026 at 6:10 AM CT.",
+  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Jan 1, 2027 at 6:10 AM CT.",
   "c": "guide",
   "daily": true
  },
