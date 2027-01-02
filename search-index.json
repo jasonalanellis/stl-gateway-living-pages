@@ -4419,90 +4419,6 @@
   "daily": true
  },
  {
-  "t": "Eddie Griffin",
-  "u": "/calendar.html",
-  "d": "Helium Comedy Club · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Voodoo Grateful Dead Night 3",
-  "u": "/calendar.html",
-  "d": "Atomic by Jamo · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Discovery Room",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "OMNIMAX: Secrets of the Sea",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "PLANETARIUM: The Little Star That Could 360",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "OMNIMAX: Lost Wolves of Yellowstone",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "ENERGY STAGE: STEM Performance",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "PLANETARIUM: The (NEW) Sky Tonight",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "OMNIMAX: Apollo 11 – First Steps Edition",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "PLANETARIUM: Planets of the Sun",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "PLANETARIUM: The Earth Today: A Changing Planet",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "OMNIMAX: Dune: Part Three",
-  "u": "/calendar.html",
-  "d": "Saint Louis Science Center · Fri, Jan 1",
-  "c": "events",
-  "daily": true
- },
- {
   "t": "The Great Gatsby",
   "u": "/calendar.html",
   "d": "The Fabulous Fox Theatre · Sat, Jan 2",
@@ -4513,6 +4429,13 @@
   "t": "Lindenwood University vs. Minnesota State University, Mankato, Women's NCAA Hockey",
   "u": "/calendar.html",
   "d": "Saint Louis Music Park · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Eddie Griffin",
+  "u": "/calendar.html",
+  "d": "Helium Comedy Club · Sat, Jan 2",
   "c": "events",
   "daily": true
  },
@@ -4552,7 +4475,77 @@
   "daily": true
  },
  {
+  "t": "Discovery Room",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "OMNIMAX: Secrets of the Sea",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "LIFE SCIENCE LAB: Amphibian Feeding",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "PLANETARIUM: The Little Star That Could 360",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "OMNIMAX: Lost Wolves of Yellowstone",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "ENERGY STAGE: STEM Performance",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "PLANETARIUM: The (NEW) Sky Tonight",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "OMNIMAX: Apollo 11 – First Steps Edition",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "PLANETARIUM: Planets of the Sun",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "PLANETARIUM: The Earth Today: A Changing Planet",
+  "u": "/calendar.html",
+  "d": "Saint Louis Science Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "OMNIMAX: Dune: Part Three",
   "u": "/calendar.html",
   "d": "Saint Louis Science Center · Sat, Jan 2",
   "c": "events",
@@ -5100,7 +5093,7 @@
  {
   "t": "St. Louis event calendar",
   "u": "/calendar.html",
-  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Jan 1, 2027 at 6:10 AM CT.",
+  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Jan 2, 2027 at 6:52 AM CT.",
   "c": "guide",
   "daily": true
  },
